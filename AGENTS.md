@@ -18,5 +18,6 @@ rule.
   its clarify → outline → write workflow.
 - `emil-design-eng` (`.agents/skills/emil-design-eng/`) — building or reviewing UI:
   animation decisions, easing and duration, component feel, motion performance, a11y.
-- `review-animations` (`.agents/skills/review-animations/`) — reviewing animation and
-  motion code against the craft bar; it defaults to flagging.
+- `improve-animations` (`.agents/skills/improve-animations/`) — the motion skill, six ways:
+  `review` (the old review-animations: defaults to flagging), `audit`, `find`, `remove`,
+  `interrupt`, `performance`. Pick the way by describing the problem.
